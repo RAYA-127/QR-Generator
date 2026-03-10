@@ -1,0 +1,75 @@
+*{
+    margin:0px;
+    padding:10px
+}
+body {
+        background-image: linear-gradient(rgb(143, 143, 143),rgb(0, 0, 0));
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.container {
+        background-image: linear-gradient(rgb(143, 143, 143),rgb(0, 0, 0));
+        border-radius: 20px;
+        width:400px;
+        padding:25px 20px;
+        position:absolute;
+        box-shadow: 0 3px 30px black;
+        height: 300px;
+        margin-top: 100px;
+}
+h3 {
+    display: flex;
+    justify-content: flex-start;
+}
+input {
+    outline: none;
+    margin-top:30px;
+    display: flex;
+    width: 370px;
+    border-radius: 20px;
+    max-width: 600px;
+}
+button {
+    margin-bottom:2px;
+    border-radius: 20px;
+    background-color: rgb(20, 20, 20);
+    color:azure;
+    cursor:pointer;
+     box-shadow: 0px 2px rgb(255, 247, 247);
+
+}
+button:hover {
+    background-color: rgb(24, 23, 23);
+    transform: scale(1.1);
+    box-shadow: 0 2px 2px rgb(255, 247, 247);
+}
+#qrImg {
+    width: 120px;
+    padding: 1px;
+}
+#imgbox.showimg {
+    max-height: 300px;
+    margin:10px auto;
+}
+.error {
+    animation: shake 0.1s linear 5;
+}
+@keyframes shake  {
+    0% {
+        transform: translateX(0);
+    }
+    25% {
+        transform: translateX(-5px);
+    }
+    50% {
+        transform: translateX(0);
+    }
+    75% {
+        transform: translateX(-5px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
